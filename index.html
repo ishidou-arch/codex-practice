@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>八西CATVアームレスリング大会 告知</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: rgba(255, 255, 255, 0.06);
+      --muted: #cbd5e1;
+      --primary: #7c3aed;
+      --primary-2: #14b8a6;
+      --accent: #f59e0b;
+      --border: rgba(255, 255, 255, 0.08);
+      --shadow: 0 18px 36px rgba(0, 0, 0, 0.25);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 25% 20%, rgba(124,58,237,0.12), transparent 35%),
+                  radial-gradient(circle at 80% 0%, rgba(20,184,166,0.12), transparent 30%),
+                  radial-gradient(circle at 15% 80%, rgba(245,158,11,0.12), transparent 35%),
+                  var(--bg);
+      color: #e2e8f0;
+      line-height: 1.6;
+      padding: 32px;
+      min-height: 100vh;
+    }
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, rgba(124,58,237,0.22), rgba(20,184,166,0.22));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 70% 20%, rgba(255,255,255,0.15), transparent 30%);
+      pointer-events: none;
+    }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      font-size: 12px;
+    }
+    h1 {
+      margin: 12px 0 8px;
+      font-size: 32px;
+      letter-spacing: 0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+    }
+    .badge-row {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .badge {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .badge svg {
+      width: 20px;
+      height: 20px;
+      color: var(--primary-2);
+    }
+    .section {
+      margin-top: 28px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+      position: relative;
+    }
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+    .card .label {
+      display: inline-block;
+      padding: 6px 10px;
+      background: rgba(124,58,237,0.14);
+      color: #e9d5ff;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+    ul { padding-left: 18px; }
+    li { margin-bottom: 6px; }
+    .highlight {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 18px;
+      align-items: center;
+    }
+    .pill-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .pill {
+      background: rgba(20,184,166,0.16);
+      color: #99f6e4;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .list-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .note {
+      background: linear-gradient(135deg, rgba(245,158,11,0.18), rgba(124,58,237,0.18));
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      color: #fff7ed;
+      box-shadow: var(--shadow);
+    }
+    .footer {
+      margin-top: 36px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    @media (max-width: 720px) {
+      body { padding: 18px; }
+      .highlight { grid-template-columns: 1fr; }
+      header { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="tag">コミュニティ・スポーツ</div>
+      <h1>八西CATVアームレスリング大会</h1>
+      <p class="subtitle">地域の力が集う1日。世界チャンピオンと真剣勝負＆ステージイベント満載！</p>
+      <div class="badge-row">
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3H5a2 2 0 0 0-2 2v3m16 0V5a2 2 0 0 0-2-2h-3m5 5v11a2 2 0 0 1-2 2h-3m-4 0H5a2 2 0 0 1-2-2V8m7 13v-6h4v6"/></svg>伊方スポーツセンター3Fアリーナ</div>
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 8v4l3 1"/><circle cx="12" cy="12" r="9"/></svg>８月３１日（日）10:00–15:00</div>
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16"/><path d="M4 18h16"/><path d="M4 6h16"/></svg>入場無料・全７ブロック</div>
+      </div>
+    </header>
+
+    <section class="section grid">
+      <div class="card">
+        <span class="label">目的</span>
+        <h3>地域の絆をさらに強く</h3>
+        <p>地域住民に最も身近なメディアとしての存在感を高め、イベントを通じて住民同士のコミュニケーションを促進し、地域社会に貢献することを目的としています。</p>
+      </div>
+      <div class="card highlight">
+        <div>
+          <span class="label">見どころ</span>
+          <h3>世界王者が参戦！</h3>
+          <p>アームレスリング世界チャンピオン・原 実誠さんと力自慢がガチバトル。迫力のステージをお見逃しなく。</p>
+          <div class="pill-stack">
+            <span class="pill">2023 IFA 世界選手権 優勝</span>
+            <span class="pill">2024 第30回 JAWA 全日本マスターズ 優勝</span>
+          </div>
+        </div>
+        <div class="note">
+          <strong>世界チャンピオン 原 実誠さん</strong><br>
+          マレーシアで開催されたIFA世界大会を制し、翌年のJAWA全日本マスターズも連覇。圧倒的パワーと技術を間近で体感！
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="grid">
+        <div class="card">
+          <span class="label">メインイベント</span>
+          <h3>アームレスリング</h3>
+          <p>全７ブロックでトーナメント実施。右利き限定、計64名がエントリー予定。</p>
+          <ul>
+            <li>小学生①1-2年（8人）</li>
+            <li>小学生②3-4年（8人）</li>
+            <li>小学生③5-6年（8人）</li>
+            <li>中学生④男子（8人）</li>
+            <li>中学生⑤女子（8人）</li>
+            <li>一般⑥男子（16人）</li>
+            <li>一般⑦女子（8人）</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="label">サブイベント</span>
+          <h3>ステージ＆パフォーマンス</h3>
+          <ul>
+            <li>ダンスフロム保内（ダンス）</li>
+            <li>伊方スポセンダンスチーム（ダンス）</li>
+            <li>少林寺（演舞）</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="label">常設エリア</span>
+          <h3>食と健康のブースも充実</h3>
+          <div class="list-grid">
+            <div>・食ブース（地元特産品販売）</div>
+            <div>・健康スポーツブース</div>
+            <div>・握力＆パンチングマシン</div>
+            <div>・キッチンカー（たこ焼き・唐揚げ・かき氷 他）</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section grid">
+      <div class="card">
+        <span class="label">タイムライン</span>
+        <h3>10:00 – 15:00</h3>
+        <p>午前から午後まで、試合とステージが交互に進行。ご家族や友人とゆっくり楽しめるスケジュールです。</p>
+      </div>
+      <div class="card">
+        <span class="label">特典</span>
+        <h3>出場者に「しらす丼」無料提供</h3>
+        <p>地元の味を楽しめるスペシャル特典をご用意。応援の皆さんもぜひ会場の食ブースへ！</p>
+      </div>
+      <div class="card">
+        <span class="label">アクセス</span>
+        <h3>伊方スポーツセンター3Fアリーナ</h3>
+        <p>来場は公共交通機関のご利用がおすすめです。入場無料で、どなたでも自由に観覧いただけます。</p>
+      </div>
+    </section>
+
+    <div class="footer">
+      お問い合わせは八西CATVまで。皆さまのご来場をお待ちしています！
+    </div>
+  </div>
+</body>
+</html>
